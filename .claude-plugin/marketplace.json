@@ -1,0 +1,15 @@
+{
+  "name": "wumbabum",
+  "owner": {
+    "name": "wumbabum"
+  },
+  "description": "Personal Claude Code plugin marketplace with vetted, version-pinned MCP servers.",
+  "plugins": [
+    {
+      "name": "browser-mcp",
+      "source": "./plugins/browser-mcp",
+      "description": "Browser MCP (browsermcp.io): drive your signed-in Chrome through the Browser MCP extension. Server pinned to @browsermcp/mcp 2.5.0.",
+      "version": "1.0.0"
+    }
+  ]
+}

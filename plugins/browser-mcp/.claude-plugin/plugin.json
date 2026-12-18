@@ -1,0 +1,10 @@
+{
+  "name": "browser-mcp",
+  "version": "1.0.0",
+  "description": "Browser MCP (browsermcp.io): drive your signed-in Chrome through the Browser MCP extension. Server pinned to @browsermcp/mcp 2.5.0.",
+  "author": {
+    "name": "wumbabum"
+  },
+  "homepage": "https://browsermcp.io/",
+  "repository": "https://github.com/browsermcp/mcp"
+}
